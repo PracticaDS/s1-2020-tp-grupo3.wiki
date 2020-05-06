@@ -15,5 +15,5 @@ Convencion adoptada:
 * **style:** //mensaje
 
 # Acceso a Firebase:
-Usuario: myprivateblog.grupo3@gmail.com.
-pass: pdsgrupo3
+* Usuario: myprivateblog.grupo3@gmail.com.
+* pass: pdsgrupo3
