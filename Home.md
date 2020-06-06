@@ -17,3 +17,10 @@ Convencion adoptada:
 # Acceso a Firebase:
 * Usuario: myprivateblog.grupo3@gmail.com
 * pass: pdsgrupo3
+
+# Reglas Firestore:
+Para modificar las reglas de Firestore se debe modificar el archivo _database.rule.json_.
+Para actualizarlo en Firebase se debe tener Firebase Cli instalado y se debe loguear mediante el comando
+`firebase login`
+Una vez logueado deployar las modificaciones con el comando `firebase deploy --only firestore:rules`
+
